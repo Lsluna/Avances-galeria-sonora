@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archivo Sonoro: Galería Multimedia</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="encabezado-principal">
+      <div class="encabezado-izquierdo">
+        <div class="icono-logo">
+          <img src="media/Icono Biblioteca sonora.png" alt="Icono Biblioteca" />
+        </div>
+        <div class="titulos-encabezado">
+          <h1>Biblioteca sonora</h1>
+          <p>Colección de audios</p>
+        </div>
+      </div>
+      <nav class="navegacion-principal">
+        <ul>
+          <li><a href="#inicio" class="activo">Inicio</a></li>
+          <li><a href="#sonidos">Sonidos</a></li>
+          <li><a href="#videos">Videos</a></li>
+        </ul>
+      </nav>
+      <div class="menu-hamburguesa">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="seccion-busqueda">
+        <div class="contenedor-busqueda">
+          <input type="text" placeholder="Busca tu contenido..." />
+          <div class="divisor-busqueda"></div>
+          <select>
+            <option value="">Seleccionar opción</option>
+          </select>
+          <div class="divisor-busqueda"></div>
+          <button type="submit" class="boton-busqueda">
+            <img src="media/Lupa.png.png" alt="Buscar" />
+          </button>
+        </div>
+      </section>
+
+      <section id="inicio" class="seccion-contexto">
+        <h2>Contexto del archivo sonoro</h2>
+        <p>
+          Este archivo sonoro es una colección organizada que busca registrar
+          las experiencias auditivas que transitan entre el entorno académico y
+          la vida urbana. A través de estas grabaciones, capturamos la esencia
+          de la rutina diaria. El propósito de este espacio es demostrar cómo
+          los sonidos construyen nuestra percepción del entorno. Desde la
+          interacción humana en la Universidad El Bosque hasta el caos
+          motorizado del tráfico en Bogotá, cada pista tiene una historia.
+          Además de los ambientes generales, hemos incluido sonidos íntimos y
+          tecnológicos que forman parte de nuestro ecosistema acústico
+          inmediato, aislando ruidos específicos como los producidos por el
+          cuerpo humano o nuestras herramientas de trabajo. Te invitamos a
+          explorar las distintas secciones mediante el menú de navegación, donde
+          encontrarás cada pista acompañada de su representación visual y
+          contexto.
+        </p>
+      </section>
+
+      <section class="seccion-tarjetas-info">
+        <article class="tarjeta-info">
+          <h3>Categorías de sonidos</h3>
+          <div class="contenido-tarjeta">
+            <img
+              src="media/Imagen Categorías.png"
+              alt="Librería"
+              class="imagen-tarjeta"
+            />
+            <ul>
+              <li>Entorno académico.</li>
+              <li>Paisaje sonoro urbano.</li>
+              <li>Sonidos biológicos.</li>
+              <li>Sonidos tecnológicos.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tarjeta-info">
+          <h3>Notas de escucha</h3>
+          <div class="contenido-tarjeta">
+            <img
+              src="media/Imagen notas de escucha.png"
+              alt="Audífonos"
+              class="imagen-tarjeta"
+            />
+            <p>
+              Recomendamos utilizar audífonos para percibir los detalles estéreo
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="sonidos" class="seccion-lista-sonidos">
+        <div class="encabezado-seccion">
+          <h2>Lista de sonidos</h2>
+          <div class="mini-busqueda">
+            <input type="text" placeholder="Busca tu contenido...." />
+            <button><img src="media/Lupa.png.png" alt="Buscar" /></button>
+          </div>
+        </div>
+
+        <ul class="navegacion-categorias">
+          <li>Sonidos de la Uni</li>
+          <li>Sonidos de la ciudad</li>
+          <li>Sonidos tecnológicos</li>
+          <li>Sonidos corporales</li>
+        </ul>
+
+        <div class="contenedor-carrusel">
+          <button class="flecha-navegacion flecha-izquierda">&lt;</button>
+
+          <div class="pista-carrusel">
+            <article class="tarjeta-multimedia">
+              <div class="contenedor-imagen-multimedia">
+                <div class="imagen-gradiente gradiente-lineal"></div>
+              </div>
+              <div class="info-multimedia">
+                <h4>Fuente de agua</h4>
+                <audio controls class="audio-personalizado">
+                  <source
+                    src="media/Sonido Universidad - Fuente.mp3"
+                    type="audio/mp3"
+                  />
+                </audio>
+              </div>
+            </article>
+
+            <article class="tarjeta-multimedia">
+              <div class="contenedor-imagen-multimedia">
+                <div class="imagen-gradiente gradiente-radial"></div>
+              </div>
+              <div class="info-multimedia">
+                <h4>Tráfico de carros</h4>
+                <audio controls class="audio-personalizado">
+                  <source
+                    src="media/Sonido Ciudad - Carros.ogg"
+                    type="audio/ogg"
+                  />
+                </audio>
+              </div>
+            </article>
+
+            <article class="tarjeta-multimedia">
+              <div class="contenedor-imagen-multimedia">
+                <div class="imagen-gradiente gradiente-conico"></div>
+              </div>
+              <div class="info-multimedia">
+                <h4>Teclado mecánico</h4>
+                <audio controls class="audio-personalizado">
+                  <source
+                    src="media/Sonido tecnológico - teclado.ogg"
+                    type="audio/ogg"
+                  />
+                </audio>
+              </div>
+            </article>
+
+            <article class="tarjeta-multimedia">
+              <div class="contenedor-imagen-multimedia">
+                <div class="imagen-gradiente gradiente-patron"></div>
+              </div>
+              <div class="info-multimedia">
+                <h4>Pop! con la boca</h4>
+                <audio controls class="audio-personalizado">
+                  <source src="media/Sonido - cuerpo.mp3" type="audio/mp3" />
+                </audio>
+              </div>
+            </article>
+          </div>
+
+          <button class="flecha-navegacion flecha-derecha">&gt;</button>
+        </div>
+      </section>
+
+      <section id="videos" class="seccion-lista-videos">
+        <h2>Lista de videos</h2>
+
+        <div class="contenedor-carrusel">
+          <button class="flecha-navegacion flecha-izquierda">&lt;</button>
+
+          <div class="pista-carrusel">
+            <article class="tarjeta-video">
+              <video controls width="300" class="reproductor-video">
+                <source src="media/Video Gesto - facial.mp4" type="video/mp4" />
+              </video>
+              <div class="info-video">
+                <h4>Video gesto</h4>
+                <p>Video realizando un gesto de interrogación</p>
+                <small>Ubicación: Hogar</small>
+              </div>
+            </article>
+
+            <article class="tarjeta-video">
+              <video controls width="300" class="reproductor-video">
+                <source
+                  src="media/Video Objeto - estático.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="info-video">
+                <h4>Video objeto</h4>
+                <p>Video de una bola de cristal estática</p>
+                <small>Ubicación: Hogar</small>
+              </div>
+            </article>
+
+            <article class="tarjeta-video">
+              <video controls width="300" class="reproductor-video">
+                <source
+                  src="media/Video Recorrido - lateral.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="info-video">
+                <h4>Video recorrido</h4>
+                <p>Video realizando un recorrido side-to-side con un juguete</p>
+                <small>Ubicación: Hogar</small>
+              </div>
+            </article>
+
+            <article class="tarjeta-video">
+              <video controls width="300" class="reproductor-video">
+                <source src="media/Video Escena - Uni.mp4" type="video/mp4" />
+              </video>
+              <div class="info-video">
+                <h4>Video escena</h4>
+                <p>Video de las canchas en la universidad</p>
+                <small>Ubicación: Universidad El Bosque</small>
+              </div>
+            </article>
+
+            <article class="tarjeta-video">
+              <video controls width="300" class="reproductor-video">
+                <source
+                  src="media/Video Ciudad - Carros.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="info-video">
+                <h4>Video recorrido ciudad</h4>
+                <p>Video caminando por la acera en la calle</p>
+                <small>Ubicación: Bogotá</small>
+              </div>
+            </article>
+          </div>
+
+          <button class="flecha-navegacion flecha-derecha">&gt;</button>
+        </div>
+      </section>
+
+      <section id="sugerencias" class="seccion-sugerencias">
+        <h2>Sugerir un Nuevo Sonido</h2>
+        <p>
+          Ayúdanos a expandir este archivo. ¿Qué sonido deberíamos registrar?
+        </p>
+
+        <form action="#" method="POST" class="formulario-sugerencias">
+          <div class="grupo-formulario">
+            <label for="nombre">Tu nombre:</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Escribe tu nombre completo"
+              required
+            />
+          </div>
+
+          <div class="grupo-formulario">
+            <label for="lugar">Lugar de la sugerencia:</label>
+            <input
+              type="text"
+              id="lugar"
+              name="lugar"
+              placeholder="Ej. Plaza principal, Laboratorio..."
+              required
+            />
+          </div>
+
+          <div class="grupo-formulario">
+            <label for="descripcion">Describe el sonido a registrar:</label>
+            <textarea
+              id="descripcion"
+              name="descripcion"
+              rows="4"
+              placeholder="Cuéntanos más sobre el entorno, el ruido ambiental..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="boton-enviar">Enviar sugerencia</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="pie-pagina-principal">
+      <p>
+        &copy; 2026 Archivo Sonoro. Examen Práctico de Lenguajes Digitales de
+        Laura Luna.
+      </p>
+    </footer>
+  </body>
+</html>
